@@ -1,0 +1,9 @@
+.banner{
+    background-image: url(../assets/img/smkn4.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top:20% ;
+    padding-bottom:20%;
+    color: #fff;
+}
+
