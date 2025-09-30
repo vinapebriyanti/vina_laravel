@@ -10,8 +10,8 @@ class EkstrakulikulerController extends Controller
 {
      public function index() : View
     {
-        $Profil = Ekstrakulikuler::latest()->paginate(10);
+        $ekstrakulikuler = Ekstrakulikuler::latest()->paginate(10);
 
-        return view('ekstrakulikuler.index', compact('ekstrakulikuler'));
+        return view('ekstrakulikuler', compact('ekstrakulikuler'));
     }
 }

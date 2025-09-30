@@ -57,7 +57,7 @@
                         <a class="btn btn-outline-primary" href="#">Baca selengkapnya</a>
                     </div>
                 </div>
-            </div>
+            </div> 
         </div>
      </div>
      <!-- TUTUP SECTION BERITA -->
@@ -177,7 +177,7 @@
         </div>
          <!-- sECTION TUTUP JURUSAN -->
     <!-- SECTION STATISTIK -->
-     <div class="row">
+     <div class="row mt-5">
         <div class="col-lg-12">
             <h2>Data Statistik</h2>
             <div class="row">

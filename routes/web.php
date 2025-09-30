@@ -1,7 +1,9 @@
 <?php
 
 use App\Http\Controllers\BeritaController;
+use App\Http\Controllers\EkstrakulikulerController;
 use App\Http\Controllers\ProfilController;
+use App\Models\Ekstrakulikuler;
 use Illuminate\Support\Facades\Route;
 
 
@@ -25,4 +27,5 @@ Route::get('/berita', function () {
     return view('berita');
 });
 
-Route::get('berita', [BeritaController::class, 'index'])->nama('berita.index');
+Route::get('/berita', [BeritaController::class, 'index'])->name('berita');
+Route::get('/ekstrakulikuler', [EkstrakulikulerController::class, 'index'])->name('ekstrakulikuler');

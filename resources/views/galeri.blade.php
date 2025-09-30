@@ -1,7 +1,7 @@
 <x-header/>
     
     <div class="container">
-        <h4 class="mt-5">Galeri</h4><br>
+        <h4 class="mt-5 text-center">Galeri</h4><br>
         <div class="card bg-light card-big text-center rounded-4">
             <h5 class="fw-semibold mt-5">Jalan Sehat Dalam Rangka HUT RI Ke 80</h5>
             <hr class="mt-3">
