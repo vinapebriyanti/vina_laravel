@@ -12,6 +12,5 @@ class Ekstrakulikuler extends Model
     protected $fillable = [
         'nama',
         'foto',
-        'isi',
     ];
 }

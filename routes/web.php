@@ -28,4 +28,7 @@ Route::get('/berita', function () {
 });
 
 Route::get('/berita', [BeritaController::class, 'index'])->name('berita');
-Route::get('/ekstrakulikuler', [EkstrakulikulerController::class, 'index'])->name('ekstrakulikuler');
+
+//Rute Ekskul
+Route::resource('ekskul', EkstrakulikulerController::class);
+Route::get('/ekstrakulikuler', [EkstrakulikulerController::class, 'ekstrakurikuler'])->name('ekstrakurikuler');

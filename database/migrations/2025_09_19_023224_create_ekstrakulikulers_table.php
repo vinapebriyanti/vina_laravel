@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('ekstrakulikulers', function (Blueprint $table) {
             $table->id();
             $table->string('nama');
-            $table->string('Foto');
+            $table->string('foto');
             $table->timestamps();
         });
     }
